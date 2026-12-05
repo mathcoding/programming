@@ -35,6 +35,7 @@ Questo repository contiene il materiale usato al [corso di Programmazione 1](htt
 
 | Data | Notebook | Link |
 |:-|:-|:-|
+|**[2026/12/03]**|[Tut 7: Liste, stringhe e files](https://github.com/mathcoding/programming/blob/master/tutorato2027/Tut7_Liste_Stringhe_e_Files.ipynb)|[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mathcoding/programming/blob/master/tutorato2027/Tut7_Liste_Stringhe_e_Files.ipynb)|
 |**[2026/11/26]**|[Tut 6: Liste e stringhe](https://github.com/mathcoding/programming/blob/master/tutorato2027/Tut6_Liste_e_Stringhe.ipynb)|[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mathcoding/programming/blob/master/tutorato2027/Tut6_Liste_e_Stringhe.ipynb)|
 |**[2026/11/19]**|[Tut 5: Pairlist map, filter e reduce](https://github.com/mathcoding/programming/blob/master/tutorato2027/Tut5_Pairlist_Map_Filter_Reduce.ipynb)|[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mathcoding/programming/blob/master/tutorato2027/Tut5_Pairlist_Map_Filter_Reduce.ipynb)|
 |**[2026/11/12]**|[Tut 4: Pairlist](https://github.com/mathcoding/programming/blob/master/tutorato2027/Tut4_Pairlist.ipynb)|[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mathcoding/programming/blob/master/tutorato2027/Tut4_Pairlist.ipynb)|
