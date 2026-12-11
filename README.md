@@ -6,6 +6,9 @@ Questo repository contiene il materiale usato al [corso di Programmazione 1](htt
 
 | Data | Notebook | Link |
 |:-|:-|:-|
+|**[2026/12/15]**|[Lab 15: Sorting builtin](https://github.com/mathcoding/programming/blob/master/notebooks/Lab15_Sorting.ipynb)|[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
+|**[2026/12/10]**|[Lab 14: Objected Oriented Programming](https://github.com/mathcoding/programming/blob/master/notebooks/Lab14_OOP.ipynb)|[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
+|**[2026/12/01]**|[Lab 13: Functional Programming](https://github.com/mathcoding/programming/blob/master/notebooks/Lab13_FunctionalProgramming.ipynb)|[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
 |**[2026/11/24]**|[Lab 12: Numeri complessi, vettori, matrici e frattali](https://github.com/mathcoding/programming/blob/master/notebooks/Lab12_NumeriComplessiVettoriMatrici.ipynb)|[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mathcoding/programming/blob/master/notebooks/Lab12_NumeriComplessiVettoriMatrici.ipynb)|[Html]|
 |**[2026/11/19]**|[Lab 11: Builtin data: liste, tuple e dizionari](https://github.com/mathcoding/programming/blob/master/notebooks/Lab11_TupleListeDizionari.ipynb)|[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mathcoding/programming/blob/master/notebooks/Lab11_TupleListeDizionari.ipynb)|[Html]|
 |**[2026/11/17]**|[Lab 10: Builtin data: stringhe](https://github.com/mathcoding/programming/blob/master/notebooks/Lab10_DatiCompostiBuiltin.ipynb)|[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mathcoding/programming/blob/master/notebooks/Lab10_DatiCompostiBuiltin.ipynb)|[Html]|
